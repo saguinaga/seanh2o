@@ -19,12 +19,12 @@
 <body>
   <div class="app">
     <aside class="sidebar">
-      <a href="../index.html#projects" class="back-portfolio" data-plausible-event="Nav - Back to Portfolio">← Portfolio</a>
+      <a href="/#case-studies" class="back-portfolio" data-plausible-event="Nav - Back to Portfolio">← Portfolio</a>
       <div class="brand">
         <img class="brand-mark" src="../logo-mark.svg?v=3" alt="" width="40" height="40" aria-hidden="true">
         <div>
           <strong>Sean Aguinaga</strong>
-          <span>Vibe coding experiment</span>
+          <span>Prototype</span>
         </div>
       </div>
 
@@ -42,14 +42,14 @@
           </select>
         </div>
         <p class="persona-pain" id="personaPain"></p>
-        <a href="../index.html#projects" class="portfolio-link" data-plausible-event="Nav - Back to Portfolio">Back to portfolio</a>
+        <a href="/#case-studies" class="portfolio-link" data-plausible-event="Nav - Back to Portfolio">Back to portfolio</a>
       </div>
     </aside>
 
     <main class="main">
       <div class="iteration-banner">
-        <strong>Vibe coding lab</strong> — upload a real PDF, walk the workflow, export to Excel or Word.
-        <a href="index.html" data-plausible-event="DocIntel - PM Roadmap">PM roadmap</a> lives separately if you want the strategy write-up.
+        <strong>Prototype</strong> — upload a PDF, walk the workflow, export to Excel or Word.
+        <a href="/work/doc-intelligence/" data-plausible-event="DocIntel - PM Roadmap">Case study</a>
       </div>
       <header class="topbar">
         <p class="eyebrow" id="stepEyebrow">Workflow lab</p>
@@ -62,16 +62,16 @@
           <p class="lab-eyebrow">What you can do here</p>
           <p>
             Drop a <strong>PDF</strong> (servicer report, loan summary, offering memorandum) and the client parses text for CRE fields.
-            Walk ingest → extract → review → deliver on the Harborview demo package, then pull real
-            <strong>.xlsx</strong> and <strong>.doc</strong> exports. Strategy notes are on the
-            <a href="index.html">PM roadmap</a> — this page is the working prototype.
+            Walk ingest → extract → review → deliver on the demo workout package, then pull
+            <strong>.xlsx</strong> and <strong>.doc</strong> exports. The write-up is on the
+            <a href="/work/doc-intelligence/">case study</a>. This page is the working prototype.
           </p>
           <blockquote class="voice-quote" id="voiceQuote">"I'm not hunting page 34 for NOI again. I need it in my model."</blockquote>
           <p class="thesis-meta">Switch stakeholder lens in the sidebar to see how delivery emphasis shifts.</p>
         </div>
 
         <div class="flow-diagram card">
-          <h3>What you'll walk through</h3>
+          <h2>What you'll walk through</h2>
           <div class="flow-track">
             <div class="flow-node"><span>01</span>Ingest</div>
             <div class="flow-arrow">→</div>
@@ -323,7 +323,7 @@
               </div>
               <div class="office-body">
                 <div class="word-doc" id="wordDoc">
-                  <h2>NPL Workout Memo</h2>
+                  <p class="word-title">NPL Workout Memo</p>
                   <p>Loan: <span class="merge-field" data-merge="loan_id">—</span> · Collateral: <span class="merge-field" data-merge="property_name">—</span></p>
                   <p>UPB: <span class="merge-field" data-merge="upb">—</span> · Days delinquent: <span class="merge-field" data-merge="delinquency">—</span></p>
                   <p>DSCR: <span class="merge-field" data-merge="dscr">—</span> · LTV: <span class="merge-field" data-merge="ltv">—</span></p>
@@ -363,11 +363,11 @@
         <div class="completion-banner card" id="completionBanner">
           <div>
             <h3>Workflow walkthrough complete</h3>
-            <p>Back to the roadmap for strategy, metrics, and phasing — or run again with a different stakeholder lens.</p>
+            <p>The case study covers the decisions and the proposed phases. Or run the walkthrough again with a different stakeholder lens.</p>
           </div>
           <div class="completion-actions">
             <button type="button" class="btn btn-ghost" id="restartBtn">Run again</button>
-            <a href="index.html" class="btn btn-primary">← PM roadmap</a>
+            <a href="/work/doc-intelligence/" class="btn btn-primary">← Case study</a>
           </div>
         </div>
       </section>

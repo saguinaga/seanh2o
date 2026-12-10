@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Grok Night Desk: Directing AI Agents to Build a High-Risk System Safely | Sean Aguinaga</title>
+  <meta name="description" content="Directing AI coding agents to build a high-risk system safely, and measuring it honestly. Simulated money only, not financial advice.">
+  <meta property="og:title" content="Grok Night Desk | Sean Aguinaga">
+  <meta property="og:description" content="Directing AI coding agents to build a high-risk system safely, and measuring it honestly. Simulated money only, not financial advice.">
+  <meta property="og:url" content="https://seanaguinaga.com/work/grok-night-desk/">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://seanaguinaga.com/images/work/grok-night-desk/dashboard.png">
+  <meta property="og:image:alt" content="Grok Night Desk dashboard in PAPER mode showing a $100.00 simulated balance, integration health, and no open positions.">
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="stylesheet" href="../case-study.css">
+</head>
+<body class="work-page">
+  <nav class="site-header" aria-label="Primary">
+    <div class="nav-container">
+      <a href="/" class="logo" data-plausible-event="Nav - Logo">
+        <img src="/logo-mark.svg?v=3" alt="" width="28" height="28" aria-hidden="true">
+        <strong>Sean Aguinaga</strong>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" data-plausible-event="Nav - Mobile Menu" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navMenu">
+        <a href="/#case-studies" data-plausible-event="Nav - Case studies">Case studies</a>
+        <a href="/#experience" data-plausible-event="Nav - Experience">Experience</a>
+        <a href="/#about" data-plausible-event="Nav - About">About</a>
+        <a href="/#tools" data-plausible-event="Nav - Also">Also</a>
+        <a href="/#contact" class="nav-cta" data-plausible-event="Nav - Contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <p class="eyebrow">Case study · AI-built systems · Risk and measurement</p>
+    <h1>Grok Night Desk: Directing AI Agents to Build a High-Risk System Safely</h1>
+    <p class="lede">I directed AI coding agents to build a 24/7 paper-trading system for one of the riskiest markets there is, put safety ahead of speed in the design, and measured the results honestly, including the loss.</p>
+    <p class="disclaimer"><strong>Disclaimer:</strong> simulated money only, not financial advice. No real funds were traded.</p>
+
+    <div class="glance">
+      <div><b>Role</b><span>Product owner and reviewer (I don't write code)</span></div>
+      <div><b>Builder</b><span>Grok Build, an AI coding CLI, wrote all the code</span></div>
+      <div><b>Checks</b><span>An independent AI reviewer checked the work</span></div>
+      <div><b>Timeline</b><span>About 2 weeks, 12+ rounds of specs</span></div>
+    </div>
+    <p>Scope: A paper (simulated money) Solana meme-coin trading desk that runs 24/7 on my home PC, with a local dashboard.</p>
+
+    <figure class="media media-dash">
+      <video autoplay muted loop playsinline poster="/images/work/grok-night-desk/dashboard.png" width="100%" aria-label="Screen recording of the Grok Night Desk dashboard in PAPER mode: a $100.00 simulated balance, no open positions, and a list of reasons coins were rejected.">
+        <source src="/images/work/grok-night-desk/dashboard.mp4" type="video/mp4">
+        <img src="/images/work/grok-night-desk/dashboard.webp" alt="Screen recording of the Grok Night Desk dashboard in PAPER mode: a $100.00 simulated balance, no open positions, and a list of reasons coins were rejected.">
+      </video>
+      <figcaption>Simulated money only, not financial advice. No real funds were traded.</figcaption>
+    </figure>
+
+    <h2>The problem</h2>
+    <p>AI coding agents can now build working software quickly. The harder question is whether a non-engineer can point them at a high-stakes domain and get something <strong>safe, observable, and honest</strong>, not just something that runs.</p>
+    <p>I picked a deliberately hostile test case: Solana meme coins. New tokens launch every minute, many are scams ("rugs"), liquidity disappears without warning, and the fastest bots take most of the gains. If an agent-built system can stay safe and tell the truth in that environment, the same product practices should carry over to calmer ones.</p>
+    <div class="callout">The goal was never "make money." It was: <strong>can I write specs, guardrails, and review steps that keep an AI-built system safe, and can I measure what it does without fooling myself?</strong></div>
+
+    <h2>My role</h2>
+    <p>I worked the way I have as a product manager for about 15 years at Auction.com, as an individual contributor:</p>
+    <ul>
+      <li>Wrote the specs and acceptance criteria for each round</li>
+      <li>Set the hard rules: what the system may never do, and what only I can change</li>
+      <li>Reviewed every round's output, then sent it to an independent AI reviewer</li>
+      <li>Owned the risk numbers and the decision to keep going, change course, or stop</li>
+    </ul>
+    <p>Grok Build wrote the code. I decided what it should do, what it must never do, and whether it was working.</p>
+
+    <h2>Approach</h2>
+    <h3>The pipeline</h3>
+    <p>Every coin passes through the same funnel. Most should be rejected, and most are.</p>
+
+    <div class="flow" role="img" aria-label="Pipeline: token feeds, pre-filters, safety checks, score, ten dollar paper buy, exits, heartbeat and dashboard">
+      <svg class="flow-h" viewBox="0 0 780 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+            <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+          </marker>
+        </defs>
+        <g font-size="13" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif">
+          <rect x="10" y="20" width="200" height="90" rx="10" fill="#fff" stroke="#cbd5e1"/>
+          <text x="110" y="52" font-weight="700" font-size="14">1. Token feeds</text>
+          <text x="110" y="74" fill="#475569">New launches +</text>
+          <text x="110" y="92" fill="#475569">GeckoTerminal trending</text>
+
+          <rect x="250" y="20" width="200" height="90" rx="10" fill="#fff" stroke="#cbd5e1"/>
+          <text x="350" y="46" font-weight="700" font-size="14">2. Pre-filters</text>
+          <text x="350" y="66" fill="#475569">Pool at least $50k, age 24h</text>
+          <text x="350" y="84" fill="#475569">Skip majors/stables</text>
+          <text x="350" y="100" fill="#475569">Skip graveyard</text>
+
+          <rect x="490" y="20" width="200" height="90" rx="10" fill="#ecfeff" stroke="#0e7490" stroke-width="1.5"/>
+          <text x="590" y="42" font-weight="700" font-size="14" fill="#0e7490">3. Safety checks</text>
+          <text x="590" y="61" fill="#475569">Danger flags, LP lock</text>
+          <text x="590" y="78" fill="#475569">Top-10 holders, bundles</text>
+          <text x="590" y="95" fill="#475569">Dev wallet, sell simulation</text>
+
+          <rect x="490" y="180" width="200" height="90" rx="10" fill="#fff" stroke="#cbd5e1"/>
+          <text x="590" y="216" font-weight="700" font-size="14">4. Score</text>
+          <text x="590" y="238" fill="#475569">Buy only at 0.35 or higher</text>
+
+          <rect x="250" y="180" width="200" height="90" rx="10" fill="#fff" stroke="#cbd5e1"/>
+          <text x="350" y="208" font-weight="700" font-size="14">5. $10 paper buy</text>
+          <text x="350" y="228" font-weight="700" font-size="14">6. Exits</text>
+          <text x="350" y="248" fill="#475569">Stop and trailing stop</text>
+
+          <rect x="10" y="180" width="200" height="90" rx="10" fill="#fff" stroke="#cbd5e1"/>
+          <text x="110" y="216" font-weight="700" font-size="14">7. Heartbeat</text>
+          <text x="110" y="238" fill="#475569">Status file and dashboard</text>
+        </g>
+        <g stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ar)">
+          <line x1="212" y1="65" x2="246" y2="65"/>
+          <line x1="452" y1="65" x2="486" y2="65"/>
+          <line x1="590" y1="112" x2="590" y2="176"/>
+          <line x1="488" y1="225" x2="454" y2="225"/>
+          <line x1="248" y1="225" x2="214" y2="225"/>
+        </g>
+        <text font-size="12" fill="#b91c1c" text-anchor="start">
+          <tspan x="610" y="140">Most coins</tspan>
+          <tspan x="610" y="158">stop at 2-3</tspan>
+        </text>
+      </svg>
+      <div class="flow-v">
+        <ol>
+          <li><b>1. Token feeds</b><small> New launches, plus a trending feed of older pools</small></li>
+          <li><b>2. Pre-filters</b><small> Pool size of at least $50,000, pool age of at least 24 hours, skip majors and stablecoins, skip coins already rejected (the "graveyard")</small></li>
+          <li class="safety"><b>3. Safety checks</b><small> Danger flags, LP lock, top-10 holder share, bundled buys, dev wallet, and a pre-buy sell simulation</small></li>
+          <li><b>4. Score</b><small> Buy only at 0.35 or higher</small></li>
+          <li><b>5. Fixed $10 paper buy</b><small> Simulated money</small></li>
+          <li><b>6. Exits</b><small> Stop loss and trailing stop</small></li>
+          <li><b>7. Heartbeat</b><small> Status file and dashboard</small></li>
+        </ol>
+      </div>
+    </div>
+
+    <h3>Safety by design</h3>
+    <p>Because AI agents were writing code that sits next to a crypto wallet, the guardrails were product requirements, not afterthoughts:</p>
+    <ul>
+      <li><strong>Paper by default.</strong> Going live takes a typed command with an amount, which is repeated back and confirmed a second time, plus a lock that only I can set.</li>
+      <li><strong>No code path can move money out of the wallet.</strong></li>
+      <li><strong>Only I edit risk numbers.</strong> Agents can propose changes but not apply them.</li>
+      <li><strong>Agents never read secrets.</strong></li>
+      <li><strong>The database is backed up before every change.</strong></li>
+      <li><strong>Plain-English status.</strong> Every agent report covers status, mode, blockers, and next action.</li>
+    </ul>
+
+    <h2>What happened</h2>
+    <h3>Run 2: the honest loss</h3>
+    <p>Under the early rules (a $25k pool floor and no age rule), Run 2 took <strong>$100 of paper money down to $2.37 over 26 trades.</strong></p>
+    <div class="stats">
+      <div class="stat stat-bad"><div class="n">$100 to $2.37</div><div class="l">Paper balance, Run 2</div></div>
+      <div class="stat"><div class="n">26</div><div class="l">Trades</div></div>
+    </div>
+
+    <h3>Diagnosis</h3>
+    <p>I asked why rather than tweaking the score. The data was clear:</p>
+    <ul>
+      <li><strong>53 of 85</strong> total paper positions closed because the pool got too thin to sell</li>
+      <li>Median hold time was <strong>about 6 minutes</strong></li>
+      <li>Median pool age when a coin was judged was <strong>about 2.4 minutes</strong> (sample of 41)</li>
+    </ul>
+    <p>The system wasn't picking bad coins so much as buying coins that were minutes old, in pools that vanished almost immediately.</p>
+
+    <h3>Response</h3>
+    <p>I raised the pool floor to <strong>$50k</strong> and added a <strong>24-hour minimum pool age</strong>. In the first 5 hours after the change, the safety layer <strong>rejected 26 of 26</strong> coins it judged, and <strong>20 of those went to $0 within 2 hours.</strong> The filter was doing its job.</p>
+    <div class="stats">
+      <div class="stat stat-good"><div class="n">26 of 26</div><div class="l">Coins rejected in first 5 hours</div></div>
+      <div class="stat stat-warn"><div class="n">20</div><div class="l">Of those went to $0 within 2 hours</div></div>
+      <div class="stat"><div class="n">0</div><div class="l">Trades so far in Run 4 (by design)</div></div>
+    </div>
+
+    <figure class="media media-chart">
+      <picture>
+        <img src="/images/work/grok-night-desk/before_after.png" width="560" alt="Before and after the safety guard, simulated money. Before: Run 2 went from $100 to $2.37 over 26 trades. After the pool floor was raised to $50k with a 24-hour minimum age: 26 of 26 risky coins rejected in the first 5 hours, and 20 of them went to $0 within 2 hours. Run 4 started with $100 and has made 0 trades so far.">
+      </picture>
+      <figcaption>Simulated money only, not financial advice.</figcaption>
+    </figure>
+
+    <h3>Run 4: patience over activity</h3>
+    <p>Under the current rules, Run 4 started with $100 and has made <strong>0 trades so far.</strong> It is staying patient instead of forcing trades. The biggest blocker is the LP lock check coming back "unknown" (<strong>135 of 186 rejections</strong>). That's the next thing to investigate. It is not a reason to loosen the rule.</p>
+
+    <h2>Decisions and course corrections</h2>
+    <table>
+      <thead><tr><th>Signal</th><th>Decision</th></tr></thead>
+      <tbody>
+        <tr><td>Positions dying because pools went thin</td><td>Raised the pool floor from $25k to $50k and added a 24h age rule</td></tr>
+        <tr><td>Backtest looked too good</td><td>Didn't trust it; changed what data gets saved</td></tr>
+        <tr><td>Zero trades in Run 4</td><td>Accepted it; being idle beats losing money to rugs</td></tr>
+        <tr><td>LP lock "unknown" dominating rejections</td><td>Flagged as the top blocker to investigate, rule unchanged</td></tr>
+      </tbody>
+    </table>
+    <p>Review also caught engineering problems that would have hurt reliability:</p>
+    <ul>
+      <li>A restart script would silently start a <strong>duplicate process</strong></li>
+      <li>A feed hit <strong>API rate limits</strong>, which was fixed with a 6-minute cache and exponential backoff</li>
+      <li>The suite stands at <strong>123 automated tests passing</strong></li>
+    </ul>
+
+    <h2>Measuring honestly</h2>
+    <p>The first backtest made the score look predictive: <strong>89% of coins scored 0.35-0.50 were up at 2 hours, versus 58.6% of coins scored below that.</strong></p>
+    <p>An independent second check found the saved price data was inflated:</p>
+    <ul>
+      <li>Rugs were hidden in data before Dec 7</li>
+      <li>Prices were single-token spot quotes</li>
+      <li>30-minute snapshots were mislabeled</li>
+      <li>The same data implied an impossible <strong>+$11.9k</strong></li>
+    </ul>
+    <div class="callout">I chose not to trust the good number. Instead, I had the system start saving the full facts for every scored coin (pool size, age, check results, and price) so a clean test is possible. A metric that flatters you is worse than no metric.</div>
+
+    <h2>What I learned</h2>
+    <p><strong>Market structure beats cleverness.</strong> In meme coins, the fastest bots and insiders capture most of the profit. Safety checks make you late by design. That tradeoff is real, and the product has to be honest about it.</p>
+    <p><strong>Write the stop rule down before you need it.</strong> Mine: collect two weeks of clean data. If the system can't beat simply holding after fees, with rugs counted, stop. Deciding that in advance takes ego out of the call.</p>
+    <p><strong>How to direct AI builders well:</strong></p>
+    <ul>
+      <li>Tight specs with clear acceptance criteria</li>
+      <li>Hard rules the agent cannot override</li>
+      <li>Independent review, because the builder shouldn't grade its own work</li>
+      <li>Plain-English status, so problems surface early</li>
+    </ul>
+
+    <h2>What's next</h2>
+    <p>The trading strategy is unproven, but the safety layer is proven: it rejected 26 of 26 coins in a window where 20 went to zero. A natural next step is turning that layer into a small <strong>"should I buy this?" token-check product</strong>. That puts the most useful part in front of people, without the riskiest part.</p>
+
+    <p class="disclaimer" style="margin-top:40px"><strong>Disclaimer:</strong> simulated money only, not financial advice.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="/#case-studies">Home</a></p>
+  </footer>
+  <script>
+    (function () {
+      var toggle = document.getElementById('navToggle');
+      var menu = document.getElementById('navMenu');
+      if (!toggle || !menu) return;
+      function closeMenu() {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open menu');
+      }
+      toggle.addEventListener('click', function () {
+        var open = menu.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+      menu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      window.addEventListener('resize', function () {
+        if (window.innerWidth > 768) closeMenu();
+      });
+    })();
+  </script>
+</body>
+</html>
