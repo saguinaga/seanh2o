@@ -317,7 +317,7 @@ function initPipelineStages() {
   container.innerHTML = PIPELINE_STAGES.map((s) => `
     <div class="stage-card" data-stage="${s.name}">
       <div class="stage-icon">${s.icon}</div>
-      <h4>${s.name}</h4>
+      <p class="stage-name">${s.name}</p>
       <p>${s.desc}</p>
     </div>
   `).join('');

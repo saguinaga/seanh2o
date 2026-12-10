@@ -9,21 +9,27 @@
   <meta property="og:description" content="Directing AI coding agents to build a high-risk system safely, and measuring it honestly. Simulated money only, not financial advice.">
   <meta property="og:url" content="https://seanaguinaga.com/work/grok-night-desk/">
   <meta property="og:type" content="article">
+  <meta property="og:image" content="https://seanaguinaga.com/images/work/grok-night-desk/dashboard.png">
+  <meta property="og:image:alt" content="Grok Night Desk dashboard in PAPER mode showing a $100.00 simulated balance, integration health, and no open positions.">
   <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
   <link rel="stylesheet" href="../case-study.css">
 </head>
 <body class="work-page">
   <nav class="site-header" aria-label="Primary">
     <div class="nav-container">
-      <a href="/" class="logo"><strong>Sean Aguinaga</strong></a>
-      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <a href="/" class="logo" data-plausible-event="Nav - Logo">
+        <img src="/logo-mark.svg?v=3" alt="" width="28" height="28" aria-hidden="true">
+        <strong>Sean Aguinaga</strong>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" data-plausible-event="Nav - Mobile Menu" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
         <span></span><span></span><span></span>
       </button>
       <div class="nav-links" id="navMenu">
-        <a href="/#work">Work</a>
-        <a href="/work/">Case studies</a>
-        <a href="/#about">About</a>
-        <a href="/#contact" class="nav-cta">Contact</a>
+        <a href="/#case-studies" data-plausible-event="Nav - Case studies">Case studies</a>
+        <a href="/#experience" data-plausible-event="Nav - Experience">Experience</a>
+        <a href="/#about" data-plausible-event="Nav - About">About</a>
+        <a href="/#tools" data-plausible-event="Nav - Also">Also</a>
+        <a href="/#contact" class="nav-cta" data-plausible-event="Nav - Contact">Contact</a>
       </div>
     </div>
   </nav>
@@ -42,11 +48,13 @@
     </div>
     <p>Scope: A paper (simulated money) Solana meme-coin trading desk that runs 24/7 on my home PC, with a local dashboard.</p>
 
-    <div class="placeholder" role="img" aria-label="Placeholder for dashboard screenshot">
-      <span class="ph-tag">PLACEHOLDER</span>
-      <strong>Dashboard screenshot</strong>
-      <em>Local Night Desk dashboard: mode (PAPER), heartbeat status, open positions, recent rejections with reasons. Crop out any wallet addresses or keys.</em>
-    </div>
+    <figure class="media media-dash">
+      <video autoplay muted loop playsinline poster="/images/work/grok-night-desk/dashboard.png" width="100%" aria-label="Screen recording of the Grok Night Desk dashboard in PAPER mode: a $100.00 simulated balance, no open positions, and a list of reasons coins were rejected.">
+        <source src="/images/work/grok-night-desk/dashboard.mp4" type="video/mp4">
+        <img src="/images/work/grok-night-desk/dashboard.webp" alt="Screen recording of the Grok Night Desk dashboard in PAPER mode: a $100.00 simulated balance, no open positions, and a list of reasons coins were rejected.">
+      </video>
+      <figcaption>Simulated money only, not financial advice. No real funds were traded.</figcaption>
+    </figure>
 
     <h2>The problem</h2>
     <p>AI coding agents can now build working software quickly. The harder question is whether a non-engineer can point them at a high-stakes domain and get something <strong>safe, observable, and honest</strong>, not just something that runs.</p>
@@ -68,7 +76,7 @@
     <p>Every coin passes through the same funnel. Most should be rejected, and most are.</p>
 
     <div class="flow" role="img" aria-label="Pipeline: token feeds, pre-filters, safety checks, score, ten dollar paper buy, exits, heartbeat and dashboard">
-      <svg class="flow-h" viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <svg class="flow-h" viewBox="0 0 780 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
           <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
             <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
@@ -112,7 +120,10 @@
           <line x1="488" y1="225" x2="454" y2="225"/>
           <line x1="248" y1="225" x2="214" y2="225"/>
         </g>
-        <text x="600" y="149" font-size="12" fill="#b91c1c" text-anchor="start">Most coins stop at 2-3</text>
+        <text font-size="12" fill="#b91c1c" text-anchor="start">
+          <tspan x="610" y="140">Most coins</tspan>
+          <tspan x="610" y="158">stop at 2-3</tspan>
+        </text>
       </svg>
       <div class="flow-v">
         <ol>
@@ -140,11 +151,10 @@
 
     <h2>What happened</h2>
     <h3>Run 2: the honest loss</h3>
-    <p>Under the early rules (a $25k pool floor and no age rule), Run 2 took <strong>$100 of paper money down to $2.37 over 26 trades, with 7 winners.</strong></p>
+    <p>Under the early rules (a $25k pool floor and no age rule), Run 2 took <strong>$100 of paper money down to $2.37 over 26 trades.</strong></p>
     <div class="stats">
       <div class="stat stat-bad"><div class="n">$100 to $2.37</div><div class="l">Paper balance, Run 2</div></div>
       <div class="stat"><div class="n">26</div><div class="l">Trades</div></div>
-      <div class="stat"><div class="n">7</div><div class="l">Winners</div></div>
     </div>
 
     <h3>Diagnosis</h3>
@@ -164,11 +174,12 @@
       <div class="stat"><div class="n">0</div><div class="l">Trades so far in Run 4 (by design)</div></div>
     </div>
 
-    <div class="placeholder" role="img" aria-label="Placeholder for before and after chart">
-      <span class="ph-tag">PLACEHOLDER</span>
-      <strong>Before/after chart</strong>
-      <em>Left: Run 2 (old rules), paper balance $100 to $2.37 and median pool age at judging about 2.4 min. Right: after the $50k / 24h rules, 26 of 26 rejected, 20 to $0 within 2h. Use only these numbers.</em>
-    </div>
+    <figure class="media media-chart">
+      <picture>
+        <img src="/images/work/grok-night-desk/before_after.png" width="560" alt="Before and after the safety guard, simulated money. Before: Run 2 went from $100 to $2.37 over 26 trades. After the pool floor was raised to $50k with a 24-hour minimum age: 26 of 26 risky coins rejected in the first 5 hours, and 20 of them went to $0 within 2 hours. Run 4 started with $100 and has made 0 trades so far.">
+      </picture>
+      <figcaption>Simulated money only, not financial advice.</figcaption>
+    </figure>
 
     <h3>Run 4: patience over activity</h3>
     <p>Under the current rules, Run 4 started with $100 and has made <strong>0 trades so far.</strong> It is staying patient instead of forcing trades. The biggest blocker is the LP lock check coming back "unknown" (<strong>135 of 186 rejections</strong>). That's the next thing to investigate. It is not a reason to loosen the rule.</p>
@@ -219,7 +230,7 @@
   </main>
 
   <footer class="site-footer">
-    <p><a href="/work/">All case studies</a> · <a href="/">seanaguinaga.com</a></p>
+    <p><a href="/#case-studies">Home</a></p>
   </footer>
   <script>
     (function () {

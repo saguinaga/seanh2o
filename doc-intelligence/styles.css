@@ -277,6 +277,7 @@ body {
   border: 1px solid rgba(0, 201, 167, 0.25);
 }
 
+.flow-diagram h2,
 .flow-diagram h3 { margin-bottom: 20px; font-size: 1rem; }
 
 .flow-track {
@@ -642,7 +643,8 @@ body {
 }
 
 .stage-icon { font-size: 1.5rem; margin-bottom: 8px; }
-.stage-card h4 { font-size: 0.8rem; margin-bottom: 4px; }
+.stage-card h4,
+.stage-card .stage-name { font-size: 0.8rem; margin-bottom: 4px; color: inherit; }
 .stage-card p { font-size: 0.7rem; color: var(--text-muted); }
 
 .extraction-log h3 { margin-bottom: 12px; font-size: 0.95rem; }
@@ -1102,7 +1104,8 @@ body {
   line-height: 1.7;
 }
 
-.word-doc h2 { margin-bottom: 16px; font-size: 1.1rem; }
+.word-doc h2,
+.word-doc .word-title { margin: 0 0 16px; font-size: 1.1rem; font-weight: 650; }
 
 .merge-field {
   background: #dbeafe;
@@ -1177,6 +1180,7 @@ body {
 
 .lab-intro p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 12px; }
 
+.flow-diagram h2,
 .flow-diagram h3 { margin-bottom: 16px; font-size: 0.95rem; }
 
 .flow-track {

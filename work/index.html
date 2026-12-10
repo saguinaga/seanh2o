@@ -2,75 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="refresh" content="0;url=/#case-studies">
+  <link rel="canonical" href="https://seanaguinaga.com/#case-studies">
   <title>Case studies | Sean Aguinaga</title>
-  <meta name="description" content="Portfolio case studies. How Sean Aguinaga directs product work, including Grok Night Desk.">
-  <meta property="og:title" content="Case studies | Sean Aguinaga">
-  <meta property="og:description" content="Portfolio case studies. How Sean Aguinaga directs product work, including Grok Night Desk.">
-  <meta property="og:url" content="https://seanaguinaga.com/work/">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
-  <link rel="stylesheet" href="case-study.css">
+  <script>location.replace("/#case-studies");</script>
 </head>
-<body class="work-page">
-  <nav class="site-header" aria-label="Primary">
-    <div class="nav-container">
-      <a href="/" class="logo"><strong>Sean Aguinaga</strong></a>
-      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
-        <span></span><span></span><span></span>
-      </button>
-      <div class="nav-links" id="navMenu">
-        <a href="/#work">Work</a>
-        <a href="/work/">Case studies</a>
-        <a href="/#about">About</a>
-        <a href="/#contact" class="nav-cta">Contact</a>
-      </div>
-    </div>
-  </nav>
-
-  <main class="wrap wrap-wide">
-    <p class="eyebrow">Portfolio</p>
-    <h1>Case studies</h1>
-    <p class="lede">Write-ups of how I ran the work. Auction.com stays on the homepage Work section. Add another card here when the next study is ready.</p>
-
-    <div class="case-cards">
-      <a class="case-card" href="grok-night-desk/">
-        <h2>Grok Night Desk</h2>
-        <p>I directed AI coding agents to build a 24/7 paper-trading system for one of the riskiest markets there is, put safety ahead of speed in the design, and measured the results honestly, including the loss.</p>
-        <div class="tags">
-          <span>AI-built systems</span>
-          <span>Risk and measurement</span>
-          <span>Paper only</span>
-        </div>
-      </a>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <p><a href="/">seanaguinaga.com</a></p>
-  </footer>
-  <script>
-    (function () {
-      var toggle = document.getElementById('navToggle');
-      var menu = document.getElementById('navMenu');
-      if (!toggle || !menu) return;
-      function closeMenu() {
-        menu.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.setAttribute('aria-label', 'Open menu');
-      }
-      toggle.addEventListener('click', function () {
-        var open = menu.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-      });
-      menu.querySelectorAll('a').forEach(function (link) {
-        link.addEventListener('click', closeMenu);
-      });
-      window.addEventListener('resize', function () {
-        if (window.innerWidth > 768) closeMenu();
-      });
-    })();
-  </script>
+<body>
+  <p><a href="/#case-studies">Case studies are on the home page.</a></p>
 </body>
 </html>

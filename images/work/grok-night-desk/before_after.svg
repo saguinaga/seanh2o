@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1080" role="img" aria-labelledby="t d" preserveAspectRatio="xMidYMid meet" style="max-width:100%;height:auto">
+<title id="t">Before and after the safety guard (simulated money)</title>
+<desc id="d">Before: Run 2 went from $100 to $2.37 over 26 trades. After the pool floor was raised to $50k with a 24-hour minimum age, the safety layer rejected 26 of 26 coins in the first 5 hours, and 20 of them went to $0 within 2 hours. Run 4 started with $100 and has made 0 trades so far. Simulated money; not proof of trading skill.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.b1,.b2,.b3{transform-box:fill-box;transform-origin:left center}
+[class^=d]{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion: no-preference){
+@keyframes k_a0{0%,1.111%{opacity:0}5.0%,100%{opacity:1}}
+.a0{animation:k_a0 18.0s infinite }
+@keyframes k_p1{0%,5.556%{opacity:0}8.889%,100%{opacity:1}}
+.p1{animation:k_p1 18.0s infinite }
+@keyframes k_p1a{0%,10.0%{opacity:0}13.333%,100%{opacity:1}}
+.p1a{animation:k_p1a 18.0s infinite }
+@keyframes k_b1{0%,10.0%{transform:scaleX(0)}15.556%,100%{transform:scaleX(1)}}
+.b1{animation:k_b1 18.0s infinite }
+@keyframes k_p1b{0%,17.778%{opacity:0}21.111%,100%{opacity:1}}
+.p1b{animation:k_p1b 18.0s infinite }
+@keyframes k_b2{0%,17.778%{transform:scaleX(0)}23.333%,100%{transform:scaleX(1)}}
+.b2{animation:k_b2 18.0s infinite }
+@keyframes k_p2{0%,27.778%{opacity:0}31.111%,100%{opacity:1}}
+.p2{animation:k_p2 18.0s infinite }
+@keyframes k_p2h{0%,31.111%{opacity:0}34.444%,100%{opacity:1}}
+.p2h{animation:k_p2h 18.0s infinite }
+@keyframes k_d0{0%,34.444%{opacity:0;transform:scale(.4);fill:#38bdf8}36.667%,47.778%{opacity:1;transform:scale(1);fill:#38bdf8}50.556%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d0{animation:k_d0 18.0s infinite}
+@keyframes k_d1{0%,34.778%{opacity:0;transform:scale(.4);fill:#38bdf8}37.0%,48.333%{opacity:1;transform:scale(1);fill:#38bdf8}51.111%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d1{animation:k_d1 18.0s infinite}
+@keyframes k_d2{0%,35.111%{opacity:0;transform:scale(.4);fill:#38bdf8}37.333%,48.889%{opacity:1;transform:scale(1);fill:#38bdf8}51.667%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d2{animation:k_d2 18.0s infinite}
+@keyframes k_d3{0%,35.444%{opacity:0;transform:scale(.4);fill:#38bdf8}37.667%,49.444%{opacity:1;transform:scale(1);fill:#38bdf8}52.222%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d3{animation:k_d3 18.0s infinite}
+@keyframes k_d4{0%,35.778%{opacity:0;transform:scale(.4);fill:#38bdf8}38.0%,50.0%{opacity:1;transform:scale(1);fill:#38bdf8}52.778%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d4{animation:k_d4 18.0s infinite}
+@keyframes k_d5{0%,36.111%{opacity:0;transform:scale(.4);fill:#38bdf8}38.333%,50.556%{opacity:1;transform:scale(1);fill:#38bdf8}53.333%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d5{animation:k_d5 18.0s infinite}
+@keyframes k_d6{0%,36.444%{opacity:0;transform:scale(.4);fill:#38bdf8}38.667%,51.111%{opacity:1;transform:scale(1);fill:#38bdf8}53.889%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d6{animation:k_d6 18.0s infinite}
+@keyframes k_d7{0%,36.778%{opacity:0;transform:scale(.4);fill:#38bdf8}39.0%,51.667%{opacity:1;transform:scale(1);fill:#38bdf8}54.444%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d7{animation:k_d7 18.0s infinite}
+@keyframes k_d8{0%,37.111%{opacity:0;transform:scale(.4);fill:#38bdf8}39.333%,52.222%{opacity:1;transform:scale(1);fill:#38bdf8}55.0%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d8{animation:k_d8 18.0s infinite}
+@keyframes k_d9{0%,37.444%{opacity:0;transform:scale(.4);fill:#38bdf8}39.667%,52.778%{opacity:1;transform:scale(1);fill:#38bdf8}55.556%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d9{animation:k_d9 18.0s infinite}
+@keyframes k_d10{0%,37.778%{opacity:0;transform:scale(.4);fill:#38bdf8}40.0%,53.333%{opacity:1;transform:scale(1);fill:#38bdf8}56.111%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d10{animation:k_d10 18.0s infinite}
+@keyframes k_d11{0%,38.111%{opacity:0;transform:scale(.4);fill:#38bdf8}40.333%,53.889%{opacity:1;transform:scale(1);fill:#38bdf8}56.667%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d11{animation:k_d11 18.0s infinite}
+@keyframes k_d12{0%,38.444%{opacity:0;transform:scale(.4);fill:#38bdf8}40.667%,54.444%{opacity:1;transform:scale(1);fill:#38bdf8}57.222%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d12{animation:k_d12 18.0s infinite}
+@keyframes k_d13{0%,38.778%{opacity:0;transform:scale(.4);fill:#38bdf8}41.0%,55.0%{opacity:1;transform:scale(1);fill:#38bdf8}57.778%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d13{animation:k_d13 18.0s infinite}
+@keyframes k_d14{0%,39.111%{opacity:0;transform:scale(.4);fill:#38bdf8}41.333%,55.556%{opacity:1;transform:scale(1);fill:#38bdf8}58.333%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d14{animation:k_d14 18.0s infinite}
+@keyframes k_d15{0%,39.444%{opacity:0;transform:scale(.4);fill:#38bdf8}41.667%,56.111%{opacity:1;transform:scale(1);fill:#38bdf8}58.889%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d15{animation:k_d15 18.0s infinite}
+@keyframes k_d16{0%,39.778%{opacity:0;transform:scale(.4);fill:#38bdf8}42.0%,56.667%{opacity:1;transform:scale(1);fill:#38bdf8}59.444%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d16{animation:k_d16 18.0s infinite}
+@keyframes k_d17{0%,40.111%{opacity:0;transform:scale(.4);fill:#38bdf8}42.333%,57.222%{opacity:1;transform:scale(1);fill:#38bdf8}60.0%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d17{animation:k_d17 18.0s infinite}
+@keyframes k_d18{0%,40.444%{opacity:0;transform:scale(.4);fill:#38bdf8}42.667%,57.778%{opacity:1;transform:scale(1);fill:#38bdf8}60.556%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d18{animation:k_d18 18.0s infinite}
+@keyframes k_d19{0%,40.778%{opacity:0;transform:scale(.4);fill:#38bdf8}43.0%,58.333%{opacity:1;transform:scale(1);fill:#38bdf8}61.111%,100%{opacity:1;transform:scale(1);fill:#f87171}}
+.d19{animation:k_d19 18.0s infinite}
+@keyframes k_d20{0%,41.111%{opacity:0;transform:scale(.4)}43.333%,100%{opacity:1;transform:scale(1)}}
+.d20{animation:k_d20 18.0s infinite}
+@keyframes k_d21{0%,41.444%{opacity:0;transform:scale(.4)}43.667%,100%{opacity:1;transform:scale(1)}}
+.d21{animation:k_d21 18.0s infinite}
+@keyframes k_d22{0%,41.778%{opacity:0;transform:scale(.4)}44.0%,100%{opacity:1;transform:scale(1)}}
+.d22{animation:k_d22 18.0s infinite}
+@keyframes k_d23{0%,42.111%{opacity:0;transform:scale(.4)}44.333%,100%{opacity:1;transform:scale(1)}}
+.d23{animation:k_d23 18.0s infinite}
+@keyframes k_d24{0%,42.444%{opacity:0;transform:scale(.4)}44.667%,100%{opacity:1;transform:scale(1)}}
+.d24{animation:k_d24 18.0s infinite}
+@keyframes k_d25{0%,42.778%{opacity:0;transform:scale(.4)}45.0%,100%{opacity:1;transform:scale(1)}}
+.d25{animation:k_d25 18.0s infinite}
+@keyframes k_lg{0%,60.0%{opacity:0}63.333%,100%{opacity:1}}
+.lg{animation:k_lg 18.0s infinite }
+@keyframes k_p3{0%,66.667%{opacity:0}70.0%,100%{opacity:1}}
+.p3{animation:k_p3 18.0s infinite }
+@keyframes k_b3{0%,67.778%{transform:scaleX(0)}72.222%,100%{transform:scaleX(1)}}
+.b3{animation:k_b3 18.0s infinite }
+@keyframes k_p3b{0%,72.222%{opacity:0}75.556%,100%{opacity:1}}
+.p3b{animation:k_p3b 18.0s infinite }
+@keyframes k_cap{0%,77.778%{opacity:0}82.222%,100%{opacity:1}}
+.cap{animation:k_cap 18.0s infinite }
+@keyframes k_all{0%,93.889%{opacity:1}100%{opacity:0}}.all{animation:k_all 18.0s infinite}
+}
+</style>
+<rect width="800" height="1080" rx="28" fill="#0f172a"/>
+<g class="all">
+<text class="a0" x="40" y="68" font-size="36" font-weight="700" fill="#f8fafc" text-anchor="start">Before vs. after the safety guard</text>
+<text class="a0" x="40" y="104" font-size="22" font-weight="400" fill="#94a3b8" text-anchor="start">Simulated (PAPER) money only. No real funds.</text>
+<line x1="40" y1="130" x2="760" y2="130" stroke="#334155" stroke-width="2"/>
+<text class="p1" x="40" y="172" font-size="24" font-weight="700" fill="#fbbf24" text-anchor="start">BEFORE: Run 2</text>
+<text class="p1" x="40" y="202" font-size="22" font-weight="400" fill="#cbd5e1" text-anchor="start">$25k pool floor, no age rule</text>
+<text class="p1a" x="40" y="250" font-size="22" font-weight="400" fill="#cbd5e1" text-anchor="start">Start</text>
+<text class="p1a" x="760" y="250" font-size="26" font-weight="700" fill="#f8fafc" text-anchor="end">$100.00</text>
+<rect class="b1" x="40" y="262" width="720" height="34" rx="6" fill="#38bdf8"/>
+<text class="p1b" x="40" y="340" font-size="22" font-weight="400" fill="#cbd5e1" text-anchor="start">End, after 26 trades</text>
+<text class="p1b" x="760" y="340" font-size="26" font-weight="700" fill="#f87171" text-anchor="end">$2.37</text>
+<rect class="b2" x="40" y="352" width="17.06" height="34" rx="4" fill="#f87171"/>
+<line x1="40" y1="420" x2="760" y2="420" stroke="#334155" stroke-width="2"/>
+<text class="p2" x="40" y="462" font-size="24" font-weight="700" fill="#34d399" text-anchor="start">AFTER: $50k floor + 24h minimum age</text>
+<text class="p2" x="40" y="492" font-size="22" font-weight="400" fill="#cbd5e1" text-anchor="start">First 5 hours under the new rules</text>
+<text class="p2h" x="40" y="548" font-size="44" font-weight="700" fill="#f8fafc" text-anchor="start">26 of 26</text>
+<text class="p2h" x="212" y="548" font-size="30" font-weight="400" fill="#f8fafc" text-anchor="start">risky coins rejected</text>
+<rect class="d0" x="40" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d1" x="96" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d2" x="152" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d3" x="208" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d4" x="264" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d5" x="320" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d6" x="376" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d7" x="432" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d8" x="488" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d9" x="544" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d10" x="600" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d11" x="656" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d12" x="712" y="574" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d13" x="40" y="630" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d14" x="96" y="630" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d15" x="152" y="630" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d16" x="208" y="630" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d17" x="264" y="630" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d18" x="320" y="630" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d19" x="376" y="630" width="48" height="48" rx="8" fill="#f87171"/>
+<rect class="d20" x="432" y="630" width="48" height="48" rx="8" fill="#64748b"/>
+<rect class="d21" x="488" y="630" width="48" height="48" rx="8" fill="#64748b"/>
+<rect class="d22" x="544" y="630" width="48" height="48" rx="8" fill="#64748b"/>
+<rect class="d23" x="600" y="630" width="48" height="48" rx="8" fill="#64748b"/>
+<rect class="d24" x="656" y="630" width="48" height="48" rx="8" fill="#64748b"/>
+<rect class="d25" x="712" y="630" width="48" height="48" rx="8" fill="#64748b"/>
+<rect class="lg" x="40" y="690" width="26" height="26" rx="5" fill="#f87171"/>
+<text class="lg" x="78" y="711" font-size="24" font-weight="700" fill="#f8fafc" text-anchor="start">20 went to $0 within 2 hours</text>
+<rect class="lg" x="40" y="728" width="26" height="26" rx="5" fill="#64748b"/>
+<text class="lg" x="78" y="749" font-size="22" font-weight="400" fill="#cbd5e1" text-anchor="start">6 did not reach $0 in that check</text>
+<line x1="40" y1="784" x2="760" y2="784" stroke="#334155" stroke-width="2"/>
+<text class="p3" x="40" y="826" font-size="24" font-weight="700" fill="#fbbf24" text-anchor="start">NOW: Run 4, same rules</text>
+<text class="p3" x="760" y="826" font-size="26" font-weight="700" fill="#f8fafc" text-anchor="end">$100.00</text>
+<rect class="b3" x="40" y="840" width="720" height="34" rx="6" fill="#34d399"/>
+<text class="p3b" x="40" y="912" font-size="26" font-weight="700" fill="#f8fafc" text-anchor="start">0 trades so far. Patient, not forced.</text>
+<line x1="40" y1="940" x2="760" y2="940" stroke="#334155" stroke-width="2"/>
+<text class="cap" x="40" y="978" font-size="22" font-weight="400" fill="#cbd5e1" text-anchor="start">Simulated (PAPER) money. Many new coins crash anyway,</text>
+<text class="cap" x="40" y="1008" font-size="22" font-weight="400" fill="#cbd5e1" text-anchor="start">so these rejections show caution, not proven skill.</text>
+<text class="cap" x="40" y="1038" font-size="22" font-weight="400" fill="#cbd5e1" text-anchor="start">The trading strategy itself is unproven.</text>
+</g>
+</svg>
