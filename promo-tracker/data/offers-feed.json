@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 1,
-    "generatedAt": "2026-12-08T03:21:47.942Z",
-    "hash": "085f524ea85d7440",
-    "previousHash": "4cb042df5e11564d",
+    "generatedAt": "2026-12-15T11:11:57.603Z",
+    "hash": "f7e7211c365740ed",
+    "previousHash": "085f524ea85d7440",
     "sources": [
       "catalog",
       "doctor_of_credit_rss",
@@ -39,7 +39,7 @@
       "source": "catalog",
       "sourceUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-chase-csr",
@@ -65,7 +65,7 @@
       "source": "catalog",
       "sourceUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-chase-cfu",
@@ -90,7 +90,7 @@
       "source": "catalog",
       "sourceUrl": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-chase-cff",
@@ -115,7 +115,7 @@
       "source": "catalog",
       "sourceUrl": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-chase-united",
@@ -140,7 +140,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-chase-ihg",
@@ -165,7 +165,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-chase-amazon",
@@ -192,7 +192,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-amex-gold",
@@ -218,7 +218,7 @@
       "source": "catalog",
       "sourceUrl": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-amex-plat",
@@ -244,7 +244,7 @@
       "source": "catalog",
       "sourceUrl": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-amex-bbp",
@@ -270,7 +270,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-amex-bcp",
@@ -295,7 +295,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-amex-delta",
@@ -320,7 +320,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-amex-hilton",
@@ -345,7 +345,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-citi-premier",
@@ -370,7 +370,7 @@
       "source": "catalog",
       "sourceUrl": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-citi-custom",
@@ -395,7 +395,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-citi-double",
@@ -420,7 +420,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-citi-costco",
@@ -448,7 +448,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-citi-strata-premier",
@@ -474,7 +474,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-discover-it",
@@ -500,7 +500,7 @@
       "source": "catalog",
       "sourceUrl": "https://www.discover.com/credit-cards/cash-back/it-card.html",
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-discover-miles",
@@ -525,7 +525,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-discover-secured",
@@ -551,7 +551,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-capone-venture",
@@ -576,7 +576,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-capone-savor",
@@ -601,7 +601,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-capone-quicksilver",
@@ -626,7 +626,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-bofa-premium",
@@ -651,7 +651,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-bofa-customized",
@@ -676,7 +676,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-bofa-unlimited",
@@ -701,7 +701,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-wf-autograph",
@@ -727,7 +727,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-wf-active-cash",
@@ -752,7 +752,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-usb-altitude",
@@ -777,7 +777,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-usb-shopper",
@@ -802,7 +802,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-usb-altitude-reserve",
@@ -828,7 +828,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-barc-jetblue",
@@ -853,7 +853,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-barc-wyndham",
@@ -878,7 +878,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-pnc-cash",
@@ -903,7 +903,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-pnc-points",
@@ -928,7 +928,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-td-double",
@@ -953,7 +953,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-td-target",
@@ -980,7 +980,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-truist-enjoy",
@@ -1005,7 +1005,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-truist-travel",
@@ -1030,7 +1030,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-regions-explore",
@@ -1055,7 +1055,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-regions-cash",
@@ -1080,7 +1080,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-53-cash",
@@ -1105,7 +1105,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-huntington-voice",
@@ -1130,7 +1130,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-bmo-cashback",
@@ -1155,7 +1155,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-nfcu-more",
@@ -1181,7 +1181,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-nfcu-cash",
@@ -1207,7 +1207,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-nfcu-flagship",
@@ -1233,7 +1233,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-penfed-pathfinder",
@@ -1259,7 +1259,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-penfed-power",
@@ -1285,7 +1285,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-dcu-platinum",
@@ -1311,7 +1311,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-dcu-cash",
@@ -1337,7 +1337,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-alliant-sig",
@@ -1363,7 +1363,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-andrews-globe",
@@ -1389,7 +1389,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-apple-card",
@@ -1415,7 +1415,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-sofi-unlimited",
@@ -1441,7 +1441,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-sofi-essential",
@@ -1466,7 +1466,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-sync-paypal",
@@ -1492,7 +1492,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-sync-venmo",
@@ -1518,7 +1518,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-sync-lowes",
@@ -1544,7 +1544,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-sync-sams",
@@ -1570,7 +1570,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-bread-bjs",
@@ -1596,7 +1596,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-comenity-ulta",
@@ -1622,7 +1622,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-elan-fidelity",
@@ -1649,7 +1649,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-chase-ink-cash",
@@ -1675,7 +1675,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-chase-ink-unlimited",
@@ -1701,7 +1701,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-amex-bgr",
@@ -1726,7 +1726,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-fnbo-getaway",
@@ -1751,7 +1751,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-creditone-plat",
@@ -1777,7 +1777,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "card-firsttech-choice",
@@ -1802,7 +1802,7 @@
       "source": "catalog",
       "sourceUrl": null,
       "docUrl": "https://www.doctorofcredit.com/",
-      "updatedAt": "2026-12-08T03:21:47.943Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     }
   ],
   "banks": [
@@ -1821,7 +1821,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/chase-bank-bonus/",
       "notes": "Verify DD requirements on DOC.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-bofa-200",
@@ -1837,7 +1837,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/best-bank-account-bonuses/",
       "notes": "Amount varies by promo period.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-capone-400",
@@ -1853,7 +1853,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/capital-one-bank-bonus-360-checking360-savings/",
       "notes": "Often requires large deposit.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-wf-325",
@@ -1869,7 +1869,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/wells-fargo-checking-bonus/",
       "notes": "Promo varies; may require DD.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-pnc-400",
@@ -1885,7 +1885,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/pnc-bank-bonus/",
       "notes": "Often tiered by deposit + DD.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-td-300",
@@ -1901,7 +1901,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/td-bank-bonus/",
       "notes": "East-coast availability.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-truist-400",
@@ -1917,7 +1917,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/truist-bank-bonus/",
       "notes": "Verify regional eligibility.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-nfcu-250",
@@ -1934,7 +1934,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/navy-federal-credit-union-bonus/",
       "notes": "Membership required.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-dcu-100",
@@ -1951,7 +1951,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/dcu-bonus/",
       "notes": "CU membership required.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-sofi-300",
@@ -1968,7 +1968,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/sofi-money-bonus/",
       "notes": "Direct deposit tiers change often.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-ally-200",
@@ -1985,7 +1985,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/best-bank-account-bonuses/",
       "notes": "Online banks rotate offers.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "bank-schwab-100",
@@ -2001,7 +2001,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/best-brokerage-bonuses-and-free-trades/",
       "notes": "Referral / transfer promos.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     }
   ],
   "portals": [
@@ -2019,7 +2019,7 @@
       "source": "curated",
       "sourceUrl": "https://www.rakuten.com/",
       "notes": "Rate varies by merchant; stack with category bonus.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "portal-topcashback",
@@ -2034,7 +2034,7 @@
       "source": "curated",
       "sourceUrl": "https://www.topcashback.com/",
       "notes": "Compare vs Rakuten before large purchases.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     }
   ],
   "transferBonuses": [
@@ -2056,7 +2056,7 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/american-express-membership-rewards-transfer-bonuses/",
       "notes": "Periodic 20–30% bonuses — wait before large transfers.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     },
     {
       "feedId": "xfer-chase-hyatt",
@@ -2074,156 +2074,111 @@
       "source": "curated",
       "sourceUrl": "https://www.doctorofcredit.com/chase-ultimate-rewards-transfer-partners/",
       "notes": "Often best value without a promo.",
-      "updatedAt": "2026-12-08T03:21:47.942Z"
+      "updatedAt": "2026-12-15T11:11:57.603Z"
     }
   ],
   "docAlerts": [
     {
-      "feedId": "doc-kroger-credit-card-150-bonus-free-boost-membership-no-annual",
+      "feedId": "doc-american-express-launches-chatgpt-integration-for-finding-03",
       "type": "cc",
-      "issuer": "Other",
-      "title": "Kroger Credit Card: $150 Bonus, Free Boost Membership, No Annual Fee",
+      "issuer": "Amex",
+      "title": "American Express Launches ChatGPT Integration For Finding &#038; Enrolling In Amex Offers",
       "valueUsd": 0,
       "hardPull": true,
       "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/new-kroger-credit-card-launches-100-bonus-free-boost-membership-no-annual-fee/",
-      "pubDate": "Mon, 07 Dec 2026 21:00:26 +0000",
-      "description": "The new Kroger credit card has now launched. U.S. Bank used to issue and manage the Kroger card but stopped accepting applications in May and converted existing cardholders to the Smartly card in July",
+      "sourceUrl": "https://www.doctorofcredit.com/american-express-launches-chatgpt-integration-for-finding-enrolling-in-amex-offers/",
+      "pubDate": "Mon, 14 Dec 2026 23:34:52 +0000",
+      "description": "American Express announced the launch of a ChatGPT plugin for finding and enrolling in Amex Offers.&#160; Many people will have security and privacy concerns about using this integration.&#160; I haven&#8217;t used the integration yet and don&#8217;t know exactly how it works, bu",
       "tags": [
         "doc-rss"
       ]
     },
     {
-      "feedId": "doc-alliant-credit-union-200-350-checking-bonus",
-      "type": "bank",
-      "issuer": "Alliant",
-      "title": "Alliant Credit Union $200-$350 Checking Bonus",
-      "valueUsd": 0,
-      "hardPull": false,
-      "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
-      "pubDate": "Mon, 07 Dec 2026 20:31:06 +0000",
-      "description": "Rakuten is offering a bonus of $100 (or 10,000 Rakuten points) when if you click through the Rakuten and open a new Alliant Credit Union Checking account. Must complete a Direct Deposit in the amount of $500+ into the new Alliant Checking account within 30 days",
-      "tags": [
-        "doc-rss"
-      ]
-    },
-    {
-      "feedId": "doc-navy-federal-credit-union-nfcu-cashrewards-credit-card-250-b",
-      "type": "transfer_bonus",
-      "issuer": "Navy Federal",
-      "title": "Navy Federal Credit Union (NFCU) cashRewards Credit Card: $250 Bonus and 1.99% APR On Balance Transfers",
-      "valueUsd": 0,
-      "hardPull": false,
-      "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/navy-federal-credit-union-nfcu-cashrewards-credit-card-250-bonus-and-0-apr-on-balance-transfers/",
-      "pubDate": "Mon, 07 Dec 2026 18:00:39 +0000",
-      "description": "Get a sign up bonus of $250 when you spend $2,500 or more within 90 days of opening a new cashRewards card from Navy Federal Credit Union. \r\n\r\nAlso, get a 0% intro APR on balance transfers for 12 months and no transfer fees.",
-      "tags": [
-        "doc-rss"
-      ]
-    },
-    {
-      "feedId": "doc-amazon-use-citi-thank-you-points-038-get-40-off-up-to-50-dis",
-      "type": "cc",
-      "issuer": "Citi",
-      "title": "Amazon: Use Citi Thank You Points &#038; Get 40% Off, Up To $50 Discount",
-      "valueUsd": 0,
-      "hardPull": true,
-      "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/amazon-use-one-citi-thankyou-point-get-40-discount-up-to-20-discount-works-on-giftcards/",
-      "pubDate": "Mon, 07 Dec 2026 17:30:20 +0000",
-      "description": "Update 12/6/26: More targeted. Valid through 12/31/26. Update 10/1/26: Deal is back and valid until December 31st, 2026, 5:00 PM PT. Share what deal you received in the comments below. The Offer Direct Link to offer (contains our affiliate link, thanks for your support) Activate ",
-      "tags": [
-        "doc-rss"
-      ]
-    },
-    {
-      "feedId": "doc-capital-one-shopping-up-to-59-5-back-on-klook",
-      "type": "cc",
-      "issuer": "Capital One",
-      "title": "Capital One Shopping: Up To 59.5% Back On Klook",
-      "valueUsd": 0,
-      "hardPull": true,
-      "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/capital-one-shopping-up-to-40-back-on-klook/",
-      "pubDate": "Mon, 07 Dec 2026 16:35:27 +0000",
-      "description": "Klook deal is back. I'm seeing up to 40% on the homepage and up to 47% via email",
-      "tags": [
-        "doc-rss"
-      ]
-    },
-    {
-      "feedId": "doc-rakuten-200-bonus-for-citi-strata-premier-signup",
-      "type": "shopping",
-      "issuer": "Citi",
-      "title": "Rakuten: $200 Bonus For Citi Strata Premier Signup",
-      "valueUsd": 0,
-      "hardPull": false,
-      "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/rakuten-100-bonus-for-citi-strata-premier-signup/",
-      "pubDate": "Mon, 07 Dec 2026 16:30:30 +0000",
-      "description": "Rakuten is offering $100 bonus when you sign up for the Citi Strata Premier card. (That's the one with the $95 annual fee and 60,000 bonus.)",
-      "tags": [
-        "doc-rss"
-      ]
-    },
-    {
-      "feedId": "doc-chase-to-restrict-referrals-across-chase-sapphire-products",
+      "feedId": "doc-lidl-get-20-shopping-coupon-with-100-select-giftcard-purchas",
       "type": "cc",
       "issuer": "Chase",
-      "title": "Chase To Restrict Referrals Across Chase Sapphire Products",
+      "title": "Lidl: Get $20 Shopping Coupon With $100 Select Giftcard Purchases (12/9-12/15)",
       "valueUsd": 0,
       "hardPull": true,
       "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/chase-to-restrict-referrals-across-chase-sapphire-products/",
-      "pubDate": "Mon, 07 Dec 2026 15:00:06 +0000",
-      "description": "As mentioned yesterday in the Chase Sapphire Vista possible new card(s) post Chase has updated the language on the refer a friend pages for Chase Sapphire cards. The new language states:",
+      "sourceUrl": "https://www.doctorofcredit.com/lidl-get-20-shopping-coupon-with-100-select-giftcard-purchases-11-24-11-28-12-13-12-19/",
+      "pubDate": "Mon, 14 Dec 2026 20:15:02 +0000",
+      "description": "Lidl is offering a $20 shopping coupon when you buy $100 in select gift cards. Offer can be done once from 11/24 - 11/28 and once from 12/13 - 12/19",
       "tags": [
         "doc-rss"
       ]
     },
     {
-      "feedId": "doc-best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-",
+      "feedId": "doc--rumor-chase-sends-out-survey-regarding-premium-hyatt-card",
       "type": "cc",
-      "issuer": "Citi",
-      "title": "Best Posts Last Week: Virgin Red 75k Offer, Triple Stack Citi Strata Elite, Year End Checklist &#038; More",
+      "issuer": "Chase",
+      "title": "[Rumor] Chase Sends Out Survey Regarding Premium Hyatt Card",
       "valueUsd": 0,
       "hardPull": true,
       "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/best-posts-last-week-virgin-red-75k-offer-triple-stack-citi-strata-elite-year-end-checklist-more/",
-      "pubDate": "Mon, 07 Dec 2026 14:00:30 +0000",
-      "description": "Synchrony is offering 75,000 points or 60,000 + $200 on the Virgin Red card until 12/7. There is a triple stack opportunity on the Citi Strata Elite, although Rakuten is down to $200 (at least for me). If you haven&#8217;t already make sure to read Chuck&#8217;s year end credit c",
+      "sourceUrl": "https://www.doctorofcredit.com/rumor-chase-sends-out-survey-regarding-premium-hyatt-card/",
+      "pubDate": "Mon, 14 Dec 2026 19:50:10 +0000",
+      "description": "US Card Forum user IvesC4 has reportedly received a survey regarding a premium Hyatt credit card. Some information found in the survey",
       "tags": [
         "doc-rss"
       ]
     },
     {
-      "feedId": "doc-capital-one-offers-dunkin-wendy-8217-s-burger-king-spend-5-0",
+      "feedId": "doc--update-should-i-apply-for-the-southwest-credit-card-now-las",
       "type": "cc",
-      "issuer": "Capital One",
-      "title": "Capital One Offers: Dunkin/Wendy&#8217;s/Burger King, Spend $5 &#038; Get $5 Back",
+      "issuer": "Other",
+      "title": "(Update) Should I Apply For The Southwest Credit Card Now? [Last Day To Apply]",
       "valueUsd": 0,
       "hardPull": true,
       "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/capital-one-offers-dunkin-wendys-burger-king-spend-5-get-5-back/",
-      "pubDate": "Mon, 07 Dec 2026 13:00:07 +0000",
-      "description": "Capital One offers is offering $5/500 points back when you spend $5+ at Dunkin/Wendy's/Burger King",
+      "sourceUrl": "https://www.doctorofcredit.com/should-i-apply-for-the-southwest-credit-card-now/",
+      "pubDate": "Mon, 14 Dec 2026 19:40:25 +0000",
+      "description": "Update 12/14/26: Today is the last day to apply to get the points to count for the companion pass. 80k-90k point bonus also ends today.&#160; Update 11/30/26: Southwest has updated the terms now to clarify a few things: Terms now allow for signup bonus points from applications th",
       "tags": [
         "doc-rss"
       ]
     },
     {
-      "feedId": "doc--last-day-synchrony-virgin-red-75-000-points-or-60-000-200-1",
+      "feedId": "doc-american-express-transfer-bonus-30-to-hilton-honors-1-2-6-",
+      "type": "transfer_bonus",
+      "issuer": "Amex",
+      "title": "American Express Transfer Bonus: 30% To Hilton Honors (1:2.6)",
+      "valueUsd": 0,
+      "hardPull": false,
+      "source": "doctor_of_credit",
+      "sourceUrl": "https://www.doctorofcredit.com/american-express-transfer-bonus-30-to-hilton-honors-12-6-7/",
+      "pubDate": "Mon, 14 Dec 2026 19:37:44 +0000",
+      "description": "You can currently receive a 30% transfer bonus when you transfer American Express Membership Rewards points to Hilton Honors points. Normally you can transfer 1,000 MR points and receive 2,000 Hilton Honors points, during this promotion you’ll receive 2,600 Hilton instead (1:2.6)",
+      "tags": [
+        "doc-rss"
+      ]
+    },
+    {
+      "feedId": "doc-american-express-business-gold-200-000-points-offer",
       "type": "cc",
-      "issuer": "Synchrony",
-      "title": "[Last Day] Synchrony Virgin Red: 75,000 Points Or 60,000 + $200 (12/1 &#8211; 12/7)",
+      "issuer": "Amex",
+      "title": "American Express Business Gold: 200,000 Points Offer",
       "valueUsd": 0,
       "hardPull": true,
       "source": "doctor_of_credit",
-      "sourceUrl": "https://www.doctorofcredit.com/synchrony-virgin-red-75000-point-bonus-9-3-9-5/",
-      "pubDate": "Mon, 07 Dec 2026 05:01:49 +0000",
-      "description": "Valid from September 3 - September 5, 2025: Synchrony Virgin Red is offering 75,000 points after $4,000 in spend within the first three months. Highest ever",
+      "sourceUrl": "https://www.doctorofcredit.com/ymmv-american-express-business-gold-200000-points-offer-via-referral-links/",
+      "pubDate": "Mon, 14 Dec 2026 19:34:59 +0000",
+      "description": "Check AmEx referral links to see if you can get this offer to show:\r\n\r\nAmerican Express is offering 200,000 points after $15,000 in spend on the American Express Business Gold card.\r\n\r\nThe card also has a 0% intro APR for 6 months.",
+      "tags": [
+        "doc-rss"
+      ]
+    },
+    {
+      "feedId": "doc--in-branch-only-penfed-credit-union-400-checking-bonus",
+      "type": "bank",
+      "issuer": "PenFed",
+      "title": "[In Branch Only] PenFed Credit Union $400 Checking Bonus",
+      "valueUsd": 0,
+      "hardPull": false,
+      "source": "doctor_of_credit",
+      "sourceUrl": "https://www.doctorofcredit.com/in-branch-only-penfed-credit-union-400-checking-bonus/",
+      "pubDate": "Mon, 14 Dec 2026 19:00:49 +0000",
+      "description": "PenFed is offering a $400 bonus when you open a new checking account and complete the following requirements",
       "tags": [
         "doc-rss"
       ]
