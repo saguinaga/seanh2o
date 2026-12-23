@@ -9,8 +9,8 @@
   <meta property="og:description" content="Directing AI coding agents to build a high-risk system safely, and measuring it honestly. Simulated money only, not financial advice.">
   <meta property="og:url" content="https://seanaguinaga.com/work/grok-night-desk/">
   <meta property="og:type" content="article">
-  <meta property="og:image" content="https://seanaguinaga.com/images/work/grok-night-desk/dashboard.png">
-  <meta property="og:image:alt" content="Grok Night Desk dashboard in PAPER mode showing a $100.00 simulated balance, integration health, and no open positions.">
+  <meta property="og:image" content="https://seanaguinaga.com/images/work/grok-night-desk/dashboard-2026-12-23-lanes.png">
+  <meta property="og:image:alt" content="Grok Night Desk dashboard in PAPER mode on Dec 23, 2026: total paper P&amp;L -$182.14 after costs across 18 lanes, paper pile $1,617.86 from $1,800, and a P&amp;L-by-lane chart of the 9 active lanes.">
   <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
   <link rel="stylesheet" href="../case-study.css">
 </head>
@@ -44,15 +44,22 @@
       <div><b>Role</b><span>Product owner and reviewer (I don't write code)</span></div>
       <div><b>Builder</b><span>Grok Build, an AI coding CLI, wrote all the code</span></div>
       <div><b>Checks</b><span>An independent AI reviewer checked the work</span></div>
-      <div><b>Timeline</b><span>About 2 weeks, 12+ rounds of specs</span></div>
+      <div><b>Timeline</b><span>Nov 29 to now, 30+ build rounds, still running</span></div>
     </div>
+
+    <h2>Where it stands (as of Dec 23, 2026)</h2>
+    <p>All of this is paper (simulated) money, read at 1:08 PM PT. No real funds were traded.</p>
+    <div class="stats">
+      <div class="stat"><div class="n">9 of 18</div><div class="l">Active lanes: A, C, I, J, N, O, P, Q, R. The other 9 are retired.</div></div>
+      <div class="stat stat-bad"><div class="n">$1,617.86</div><div class="l">Paper pile, from $1,800. −$182.14 (−10.1%), open positions at their current price.</div></div>
+      <div class="stat"><div class="n">0 of 9</div><div class="l">7-day gate: 0 of 9 lanes met, closest C 22/30, +$18.30.</div></div>
+    </div>
+    <p>The test now is whether selling early when a coin's exit gets thin (the drain exits on lanes N, O, P, and R) or an 8% trailing stop (lane Q) beats the lanes without them. Price quotes now come from Jupiter first.</p>
+
     <p>Scope: A paper (simulated money) Solana meme-coin trading desk that runs 24/7 on my home PC, with a local dashboard.</p>
 
     <figure class="media media-dash">
-      <video autoplay muted loop playsinline poster="/images/work/grok-night-desk/dashboard.png" width="100%" aria-label="Screen recording of the Grok Night Desk dashboard in PAPER mode: a $100.00 simulated balance, no open positions, and a list of reasons coins were rejected.">
-        <source src="/images/work/grok-night-desk/dashboard.mp4" type="video/mp4">
-        <img src="/images/work/grok-night-desk/dashboard.webp" alt="Screen recording of the Grok Night Desk dashboard in PAPER mode: a $100.00 simulated balance, no open positions, and a list of reasons coins were rejected.">
-      </video>
+      <img src="/images/work/grok-night-desk/dashboard-2026-12-23-lanes.png" width="1440" height="1000" alt="Grok Night Desk dashboard in PAPER mode on Dec 23, 2026: total paper P&amp;L -$182.14 after costs across 18 lanes, paper pile $1,617.86 from $1,800, and a P&amp;L-by-lane chart of the 9 active lanes." loading="eager" decoding="async">
       <figcaption>Simulated money only, not financial advice. No real funds were traded.</figcaption>
     </figure>
 
@@ -212,9 +219,107 @@
     </ul>
     <div class="callout">I chose not to trust the good number. Instead, I had the system start saving the full facts for every scored coin (pool size, age, check results, and price) so a clean test is possible. A metric that flatters you is worse than no metric.</div>
 
+    <h2>Since then: testing one rule at a time</h2>
+    <p>After the first two weeks I changed the question. Instead of one rule set, the desk runs paper lanes side by side. Each lane has a $100 paper bankroll and $10 paper trades. No real funds are involved.</p>
+    <p>Lane A is the original rules. Lane C turns the safety checks off. Other lanes start from Lane C and change exactly one thing. Some add back one safety check: bundled buys, dev-wallet age, top-10 holders, copycat tickers, dev funding, or LP lock. Others keep Lane C's entry and change only the exit: a tight stop, a wide stop, a quick take-profit, a 2-hour hold, a trailing stop, or a drain exit. Changing one thing per lane is what shows which rule helps.</p>
+    <p>As of Dec 23, 2026, 1:08 PM PT, all of this is paper money:</p>
+    <div class="stats">
+      <div class="stat"><div class="n">18 lanes</div><div class="l">18 × $100 = $1,800 paper start</div></div>
+      <div class="stat stat-bad"><div class="n">$1,617.86</div><div class="l">Paper pile, −$182.14 (−10.1%)</div></div>
+      <div class="stat"><div class="n">9 active</div><div class="l">9 retired; history stays on the dashboard</div></div>
+    </div>
+    <p>The paper pile counts open positions at their current price. Active lanes are A, C, I, J, N, O, P, Q, and R. Retired lanes are B, D, E, F, G, H, K, L, and M. They stopped taking new trades because they traded too rarely or lost.</p>
+    <p>The newest lanes started Dec 23. P is Lane C plus a looser drain exit. Q is Lane C plus an 8% trailing stop. R uses G's entry (the dev-funding check) plus the drain exit. O is J (wide stop) plus the drain exit, and it started Dec 22. N is Lane C plus the drain exit, and it started Dec 18.</p>
+    <p>Month to date, after costs, the best active lanes are I, tight stop (+$21.12 over 16 closed trades), and J, wide stop (+$20.78 over 16 closed trades), then C, no checks (+$10.82 over 33 closed trades). Lane A has not traded since Dec 7.</p>
+    <table class="stack-rows" style="table-layout:fixed">
+      <colgroup>
+        <col style="width:8%">
+        <col style="width:42%">
+        <col style="width:12%">
+        <col style="width:38%">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Lane</th>
+          <th>What it tests</th>
+          <th>Status</th>
+          <th style="letter-spacing:0;white-space:nowrap">Month to date, after costs</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Lane">A</td>
+          <td data-label="What it tests">Original rules</td>
+          <td data-label="Status">Active</td>
+          <td data-label="Month to date, after costs" style="white-space:nowrap">No trades since Dec 7</td>
+        </tr>
+        <tr>
+          <td data-label="Lane">C</td>
+          <td data-label="What it tests">No checks</td>
+          <td data-label="Status">Active</td>
+          <td data-label="Month to date, after costs" style="white-space:nowrap">+$10.82 over 33 closed trades</td>
+        </tr>
+        <tr>
+          <td data-label="Lane">I</td>
+          <td data-label="What it tests">Tight stop</td>
+          <td data-label="Status">Active</td>
+          <td data-label="Month to date, after costs" style="white-space:nowrap">+$21.12 over 16 closed trades</td>
+        </tr>
+        <tr>
+          <td data-label="Lane">J</td>
+          <td data-label="What it tests">Wide stop</td>
+          <td data-label="Status">Active</td>
+          <td data-label="Month to date, after costs" style="white-space:nowrap">+$20.78 over 16 closed trades</td>
+        </tr>
+        <tr>
+          <td data-label="Lane">N</td>
+          <td data-label="What it tests">C + drain exit</td>
+          <td data-label="Status">Active</td>
+          <td data-label="Month to date, after costs" style="white-space:nowrap">+$0.74 over 12 closed trades</td>
+        </tr>
+        <tr>
+          <td data-label="Lane">O</td>
+          <td data-label="What it tests">J + drain exit</td>
+          <td data-label="Status">Active</td>
+          <td data-label="Month to date, after costs" style="white-space:nowrap">+$1.96 over 3 closed trades</td>
+        </tr>
+        <tr>
+          <td data-label="Lane">P</td>
+          <td data-label="What it tests">C + looser drain exit</td>
+          <td data-label="Status">Active</td>
+          <td data-label="Month to date, after costs" style="white-space:nowrap">$0.00, no closed trades yet</td>
+        </tr>
+        <tr>
+          <td data-label="Lane">Q</td>
+          <td data-label="What it tests">C + 8% trailing stop</td>
+          <td data-label="Status">Active</td>
+          <td data-label="Month to date, after costs" style="white-space:nowrap">$0.00, no closed trades yet</td>
+        </tr>
+        <tr>
+          <td data-label="Lane">R</td>
+          <td data-label="What it tests" style="white-space:nowrap">Dev-funding check + drain exit</td>
+          <td data-label="Status">Active</td>
+          <td data-label="Month to date, after costs" style="white-space:nowrap">$0.00, no closed trades yet</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>The 7-day readiness gate is judged per lane. A lane passes only if that lane alone has 30 or more closed trades in the last 7 days and is profitable after costs. Current gate line: <strong>7-day gate: 0 of 9 lanes met, closest C 22/30, +$18.30</strong>. No lane has passed.</p>
+
+    <h3>The biggest lesson: can I actually sell this?</h3>
+    <p>On Dec 18, four lanes bought the same thin coin, LENS. It passed the sell check at purchase. Within about 8 minutes the pool drained, and each lane lost its full $10 of paper money. Being able to get out when you get in is not enough. You have to keep checking.</p>
+    <p>The drain-exit lanes (N, then O, P, and R) are the test of selling as soon as the exit gets thin, run against the same lane without that rule. It is too early to say whether that helps.</p>
+
+    <h3>Honest numbers, honest fills</h3>
+    <p>The first scoreboard flattered the desk. I had it fixed so results count fees and slippage, drop trades built on bad prices, and fill paper trades at real quotes. The dashboard says "after costs."</p>
+    <p>Price quotes now come from Jupiter's keyless API first, with the GeckoTerminal price as the fallback.</p>
+    <p>One morning the simulator froze for about four hours. A bad price tripped a logging bug, and every pass crashed before it could check exits. That was fixed with a backup and one planned restart, and the 13 stuck positions closed. Recovery from internet drops and PC reboots was added afterwards, so the desk pauses safely when prices stop coming in and starts itself again after a reboot.</p>
+
     <h2>What I learned</h2>
     <p><strong>Market structure beats cleverness.</strong> In meme coins, the fastest bots and insiders capture most of the profit. Safety checks make you late by design. That tradeoff is real, and the product has to be honest about it.</p>
     <p><strong>Write the stop rule down before you need it.</strong> Mine: collect two weeks of clean data. If the system can't beat simply holding after fees, with rugs counted, stop. Deciding that in advance takes ego out of the call.</p>
+    <p><strong>Fail fast, one change at a time.</strong> Running many lanes, each changing one rule, taught me more in a week than tuning one rule set did.</p>
+    <p><strong>Ask whether you can get out, not just whether you can get in.</strong> The LENS loss was a liquidity problem, not a picking problem, and liquidity can vanish minutes after you buy.</p>
+    <p><strong>Plan for failure.</strong> A system that runs 24/7 has to survive bad prices, internet drops, and reboots, and say so plainly when it can't.</p>
     <p><strong>How to direct AI builders well:</strong></p>
     <ul>
       <li>Tight specs with clear acceptance criteria</li>
@@ -223,8 +328,17 @@
       <li>Plain-English status, so problems surface early</li>
     </ul>
 
-    <h2>What's next</h2>
-    <p>The trading strategy is unproven, but the safety layer is proven: it rejected 26 of 26 coins in a window where 20 went to zero. A natural next step is turning that layer into a small <strong>"should I buy this?" token-check product</strong>. That puts the most useful part in front of people, without the riskiest part.</p>
+    <h2>Path forward</h2>
+    <p>The goal is to find out, honestly, whether any set of rules makes money after costs, before a single real dollar is involved. This is a plan, and the desk stays on paper while it runs.</p>
+    <ol>
+      <li><strong>Trust the numbers.</strong> Honest after-cost results and honest fills are done. The price-quote source fix is done: quotes come from Jupiter's keyless API first, with the GeckoTerminal price as the fallback.</li>
+      <li><strong>Pass a 7-day readiness gate.</strong> A lane passes when that lane alone closes 30 or more trades in 7 days and is profitable after costs.</li>
+      <li><strong>Keep learning.</strong> Lanes that lose get replaced with variations of the lanes that are ahead, so a current best lane is always tested against challengers.</li>
+      <li><strong>One lane, small and capped.</strong> If a lane passes, one winning lane would go into a small, capped real-money pilot. Only I can approve that. The other lanes keep running on paper as challengers. A challenger replaces the live lane only if it wins over 7 days and 30 or more trades, and only with my OK.</li>
+      <li><strong>Test bigger trades on paper first.</strong> One paper copy of a lane would size each trade at 10% of that lane's balance, with a $10 minimum. It would raise the size only at new highs, and the size would stay capped by the pool's liquidity.</li>
+      <li><strong>Paper stocks simulator.</strong> After that, the same approach goes to a paper stocks simulator.</li>
+    </ol>
+    <p>Right now, no lane has passed the gate.</p>
 
     <p class="disclaimer" style="margin-top:40px"><strong>Disclaimer:</strong> simulated money only, not financial advice.</p>
   </main>
